@@ -1,0 +1,15 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+
+# Python
+*.pyc
+__pycache__/
+
+# VSCode
+.vscode/
+
+# Linux temp files
+*~
+
